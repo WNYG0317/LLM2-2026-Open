@@ -1,0 +1,7 @@
+{
+  "runname": "run021-training-multihop-sft",
+  "base_model": "Qwen/Qwen3.5-0.8B",
+  "base_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "repo_id": "trex1185/qwen35-08b-multihop-sft",
+  "revision": "0b6b1a441f2752cb15c54ec3569741de586178e0"
+}
